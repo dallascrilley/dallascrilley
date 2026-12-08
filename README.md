@@ -1,6 +1,6 @@
 # Dallas Crilley
 
-I build the integrations, internal tools, and automation that connect how a business runs. Ten years inside my family's PR firm in Dallas as the only engineer: CRM, billing, six vendor APIs, and lately AI pipelines with a person holding the release button. Python and TypeScript.
+I build the integrations, internal tools, and automation that connect how a business runs. Eight years inside my family's PR firm in Dallas as the only engineer: CRM, billing, six vendor APIs, and lately AI pipelines with a person holding the release button. Python and TypeScript.
 
 **Site:** [dallascrilley.com](https://dallascrilley.com) · **Email:** dallas@dallascrilley.com
 
