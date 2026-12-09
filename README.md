@@ -6,6 +6,7 @@ I build the integrations, internal tools, and automation that connect how a busi
 
 ## Start here
 
+- [ukg-payroll-register](https://github.com/dallascrilley/ukg-payroll-register): UKG-format payroll registers reconciled against Toast-format time punches on synthetic data, with dbt models and an operator workbench
 - [throughline-connector-kit](https://github.com/dallascrilley/throughline-connector-kit): the four-method connector contract and sync engine behind six production vendor integrations, sanitized
 - [reconciler](https://github.com/dallascrilley/reconciler): billing discrepancy detection with a required human approval before any invoice changes, on synthetic data; a synthetic rebuild inspired by private Meter billing-audit work
 - [vouch](https://github.com/dallascrilley/vouch): human review as an API, with offline end-to-end harnesses that use simulated reviewers
