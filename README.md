@@ -1,27 +1,31 @@
 # Dallas Crilley
 
-I build the integrations, internal tools, and automation that connect how a business runs. Eight years inside my family's PR firm in Dallas as the only engineer: CRM, billing, six vendor APIs, and lately AI pipelines with a person holding the release button. Python and TypeScript.
+I connect a company's CRM, billing and operations systems, and automate the manual work between them. Mostly Python, TypeScript and SQL.
 
-**Site:** [dallascrilley.com](https://dallascrilley.com) · **Email:** dallas@dallascrilley.com
+Since 2018 I've done that at Real News Public Relations, a PR and podcast company in Dallas. I'm looking for a business systems, integrations or internal automation role in Dallas-Fort Worth, or remote in the US.
 
-## Start here
+[dallascrilley.com](https://dallascrilley.com) · [LinkedIn](https://www.linkedin.com/in/dallascrilley) · dallas@dallascrilley.com
 
-- [ukg-payroll-register](https://github.com/dallascrilley/ukg-payroll-register): UKG-format payroll registers reconciled against Toast-format time punches on synthetic data, with dbt models and an operator workbench
-- [throughline-connector-kit](https://github.com/dallascrilley/throughline-connector-kit): the four-method connector contract and sync engine behind six production vendor integrations, sanitized
-- [reconciler](https://github.com/dallascrilley/reconciler): billing discrepancy detection with a required human approval before any invoice changes, on synthetic data; a synthetic rebuild inspired by private Meter billing-audit work
-- [vouch](https://github.com/dallascrilley/vouch): human review as an API, with offline end-to-end harnesses that use simulated reviewers
-- [shipwright](https://github.com/dallascrilley/shipwright): approved issue to reviewable pull request, with tests on the handoff between agent output and human review
-- [holdfast](https://github.com/dallascrilley/holdfast): append-only decision ledger and a human publish gate, rebuilt around a synthetic domain
+## Work I can walk you through
 
-The production systems these came from (Meter, Throughline, CoHost AI Studio) are private. The site tells each story, including which numbers are self-reported.
+**Meter** moves telecom usage from Intermedia into ConnectWise invoices. It shows a preview of every change before it writes one. A December 2025 audit across 202 accounts caught a bug before the next invoices went out.
 
-Most of this catalog was published in one pass while I assembled the portfolio, so a repo's first commit date is not its development timeline. Where the scaffold-versus-hand-written split matters, the repo says so (see Winnow's [docs/receipts.md](https://github.com/dallascrilley/winnow/blob/main/docs/receipts.md)).
+**Throughline** pulls QuickBooks, Copper, Basecamp, PandaDoc, Acuity and Airtable into one client record in Postgres.
 
-## Agent commits
+Both are private company systems. The first two repos below are small public versions of the same ideas.
 
-Agents commit under this login and I own the merge. Each repository's verification command has to pass before I merge, CI runs where it exists, and a person makes every irreversible call. Open any repo's history and the split is visible: agent commits carry implementation, my commits set direction, resolve review findings, and cut releases.
+## Code you can read
 
-## Writing
+| Repo | The problem it works on |
+| --- | --- |
+| [reconciler](https://github.com/dallascrilley/reconciler) | Invoices that don't match the contract. It finds the difference, proposes a fix, and waits for a person to approve it. |
+| [throughline-connector-kit](https://github.com/dallascrilley/throughline-connector-kit) | Syncing several vendor APIs without rewriting the sync logic for each one. |
+| [ukg-payroll-register](https://github.com/dallascrilley/ukg-payroll-register) | Payroll and time punches that disagree, across 8 made-up restaurants. |
+| [q2see-demo](https://github.com/dallascrilley/q2see-demo) | Signed contracts that never got invoiced, found from a CRM export. |
+| [intune-why](https://github.com/dallascrilley/intune-why) | A long list of noncompliant devices, and which few fixes clear most of them. |
 
-- [The Four-Method Connector Contract, and Knowing When to Stop](https://dallascrilley.com/writing/throughline-connectors)
-- [When the API Returns 500, Did the Charge Post or Not?](https://dallascrilley.com/writing/meter-idempotent-sync)
+These all run on synthetic data. Short on time? Start with [the reconciler's detection rules](https://github.com/dallascrilley/reconciler/blob/main/src/findings/detectors.ts). It's one file, 164 lines.
+
+## How I use AI
+
+I build with coding agents, mainly Claude Code, Codex and Cursor, and they write much of the code here. I pick the problem, set the rules, review the result and own what ships. Ask me about any file.
