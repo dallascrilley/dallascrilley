@@ -1,18 +1,20 @@
 # Dallas Crilley
 
-I connect a company's CRM, billing and operations systems, and automate the manual work between them. Mostly Python, TypeScript and SQL.
+I find the work people do by hand between a company's systems, build the fix, and get the team using it. Mostly Python, TypeScript and SQL.
 
-Since 2018 I've done that at Real News Public Relations, a PR and podcast company in Dallas. I'm looking for a business systems, integrations or internal automation role in Dallas-Fort Worth, or remote in the US.
+I led technology and business systems at Real News Public Relations in Dallas from 2018 to 2026, and I'm an advisor there now. I also do freelance systems integration. I'm looking for an AI automation, business systems or integrations role in Dallas-Fort Worth, or remote in the US.
 
 [dallascrilley.com](https://dallascrilley.com) · [LinkedIn](https://www.linkedin.com/in/dallascrilley) · dallas@dallascrilley.com
 
 ## Work I can walk you through
 
-**Meter** moves telecom usage from Intermedia into ConnectWise invoices. It shows a preview of every change before it writes one. A December 2025 audit across 202 accounts caught a bug before the next invoices went out.
+**Meter** (freelance, 2024 to now) turns Intermedia usage reports into ConnectWise charges for a telecom reseller with hundreds of downstream customer accounts. It let the client move off its old billing system and onto ConnectWise, which wasn't practical by hand. Staff preview every change, and a retry can't bill twice.
 
-**Throughline** pulls QuickBooks, Copper, Basecamp, PandaDoc, Acuity and Airtable into one client record in Postgres.
+**Throughline** pulls QuickBooks, Copper, Basecamp, PandaDoc, Acuity and Airtable into one client record in Postgres. I designed and built it at Real News.
 
-Both are private company systems. The first two repos below are small public versions of the same ideas.
+**ScoopSeeker** matched reporters' requests for sources to PR clients. It started as an internal tool in 2023, and I released an iPhone version in 2024.
+
+The code for these is private. The first two repos below are small public versions of ideas from Meter and Throughline.
 
 ## Code you can read
 
